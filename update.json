@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.3",
-  "latestVersionCode": 4,
-  "minimumVersionCode": 4,
-  "updateMessage": "MyGWA 1.0.3 is now available! This update includes bug fixes and improvements.",
-  "apkUrl": "https://github.com/gwaapp/Mygwa/releases/download/v1.0.3/MyGwa.apk"
+  "latestVersion": "1.0.4",
+  "latestVersionCode": 5,
+  "minimumVersionCode": 5,
+  "updateMessage": "MyGWA 1.0.4 is now available! This update includes bug fixes and UI improvements.",
+  "apkUrl": "https://github.com/gwaapp/Mygwa/releases/download/v1.0.4/MyGWA.apk"
 }
